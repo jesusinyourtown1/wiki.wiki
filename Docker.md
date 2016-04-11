@@ -46,3 +46,8 @@ then
 ```bash
 :w ! sudo tee %
 ``` 
+
+#### Run long bash script with sudo 
+```bash
+sudo /bin/bash -c "YOUR_LONG_COMMAND_HERE"
+```
