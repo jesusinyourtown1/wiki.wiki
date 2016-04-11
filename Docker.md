@@ -1,4 +1,4 @@
-# Stop / remove all Docker containers
+## Stop / remove all Docker containers
 
 
 ```bash
