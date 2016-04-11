@@ -21,3 +21,11 @@ docker ps
 ```bash
 docker ps -a
 ```  
+
+## Other
+
+#### Freeing up a TCP/IP port
+
+```bash
+sudo fuser -k PORT_HERE/tcp
+```  
