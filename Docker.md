@@ -29,3 +29,20 @@ docker ps -a
 ```bash
 sudo fuser -k PORT_HERE/tcp
 ```  
+
+#### VI (VIM) Editor
+
+- How to copy paste contents in VI editor?
+http://askubuntu.com/questions/256782/how-to-copy-paste-contents-in-vi-editor
+
+- Saving a read-only file edited in vi / vim
+http://www.geekyboy.com/archives/629
+
+
+```bash
+:w!
+``` 
+then
+```bash
+:w ! sudo tee %
+``` 
