@@ -7,7 +7,7 @@ docker pull zoomdata/quickstart:latest
 
 docker run -d -p 80:8080 --name zd-qs --sig-proxy=false zoomdata/quickstart:latest
 ``` 
-> If 8080 already in use - kill processes on this port [how to](https://github.com/jesusinyourtown1/wiki/wiki/Docker) 
+> If 8080 already in use - [kill processes on this port](https://github.com/jesusinyourtown1/wiki/wiki/Docker) 
 
  
   Then:
