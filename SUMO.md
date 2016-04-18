@@ -1,4 +1,4 @@
-## Deal with OSM
+## Dealing with OSM
 - Download map from openstreetmaps.org
 - Run:
 ```bash
