@@ -55,3 +55,5 @@
 ```bash
  python /home/dmitry/SUMO/sumo/tools/randomTrips.py -n map.net.xml -r map.rou.xml -e 100 -l 
 ```
+
+netconvert --tls.guess-signals --tls.guess-signals.dist  --osm-files map.osm -o map.net.xml
