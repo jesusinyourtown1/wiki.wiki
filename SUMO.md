@@ -1,3 +1,11 @@
+## Commands
+
+```bash
+echo "Hello world" > /dev/tcp/192.168.73.1/12345
+```
+
+
+
 ## Dealing with OSM
 - Download map from openstreetmaps.org
 - Run:
