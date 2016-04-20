@@ -3,8 +3,12 @@
 ```bash
 echo "Hello world" > /dev/tcp/192.168.73.1/12345
 ```
-
-
+```bash
+chmod +x script.sh
+```
+```bash
+ sumo -c map.sumo.cfg --emission-output localhost:12345
+```
 
 ## Dealing with OSM
 - Download map from openstreetmaps.org
