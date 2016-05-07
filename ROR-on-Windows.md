@@ -29,3 +29,17 @@ GOTO :EOF
 :WinNT
 @"%~dp0ruby.exe" "%~dpn0" %*
 ``` 
+
+
+#### 3. Error: 
+```bash
+Uncaught exception: No source of timezone data could be found.
+```  
+
+#### Solution:
+Install gem:
+```ruby
+gem install tzinfo-data
+``` 
+
+More at: https://github.com/tzinfo/tzinfo/wiki/Resolving-TZInfo::DataSourceNotFound-Errors
