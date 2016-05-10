@@ -52,3 +52,35 @@ bundle exec rake db:rollback
 ```ruby
 bundle exec rake db:migrate VERSION=0
 ```
+
+
+### A bit of Ruby  
+
+
+```ruby
+>> "foobar".empty?
+=> false
+>> "".empty?
+=> true
+
+>> if s.nil?
+
+>> elsif s.include?("foo")
+
+```
+
+##### Hash keys
+```ruby
+>> user = { :name => "Michael Hartl", :email => "michael@example.com" }
+=> {:name=>"Michael Hartl", :email=>"michael@example.com"}
+>> user[:name]              # Access the value corresponding to :name.
+=> "Michael Hartl"
+>> user[:password]          # Access the value of an undefined key.
+=> nil
+```
+
+### Back to Rails
+```ruby
+root_path -> '/'
+root_url  -> 'http://www.example.com/'
+```
