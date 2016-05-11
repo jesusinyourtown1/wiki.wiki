@@ -84,3 +84,51 @@ bundle exec rake db:migrate VERSION=0
 root_path -> '/'
 root_url  -> 'http://www.example.com/'
 ```
+
+
+### Dealing with model basic interactions
+
+```ruby
+User.find(1)
+```
+```ruby
+User.find_by(email: "mhartl@example.com")
+```
+```ruby
+User.first
+User.all
+```
+
+#### Update model
+
+
+```ruby
+>> user.email = "mhartl@example.net"
+=> "mhartl@example.net"
+>> user.save
+=> true
+```
+```ruby
+>> user.update_attributes(name: "The Dude", email: "dude@abides.org")
+=> true
+```
+
+#### Model testing
+```ruby
+
+  def setup
+    @user = User.new(name: "Example User", email: "user@example.com")
+  end
+
+  test "should be valid" do
+    assert @user.valid?
+  end
+```
+```ruby
+ bundle exec rake test:models
+```
+
+##### Validate in model
+```ruby
+ validates :name, presence: true, length: { maximum: 50 }
+```
