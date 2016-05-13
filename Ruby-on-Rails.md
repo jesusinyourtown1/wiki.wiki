@@ -151,5 +151,21 @@ end
 ```
 
 
+##### Password
+```ruby
+ has_secure_password
+ validates :password, presence: true, length: { minimum: 6 }
+```
+
+##### Find by
+```ruby
+user = User.find_by(email: "mhartl@example.com")
+```
+
+##### Authenticate
+```ruby
+ user.authenticate("password")
+```
+
 
 
