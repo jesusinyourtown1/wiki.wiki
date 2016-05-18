@@ -41,4 +41,5 @@ Print RDD:
 ```spark
 rddName.foreach(println)
 ```
-#### 
+#### Standalone Scala & Maven project in IntelliJ IDEA
+https://www.ivankrizsan.se/2016/03/27/creating-a-scala-project-with-maven-dependency-management-for-gatling-testing-in-intellij-idea/
