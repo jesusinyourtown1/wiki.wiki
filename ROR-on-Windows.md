@@ -1,5 +1,13 @@
 # Ruby on Rails on Windows
 
+### Acivate RM: 
+
+0.1) Имя пользователя должно быть на латинице,иначе будут проблемы при активации.
+1) Заходим Help/Register… -> License server.
+2) В поле пишем “http://idea.qinxi1992.cn”.
+3) Жмем ОК.
+
+
 #### 1. Error: 
 TypeError: Object doesn't support this property or method (in C:/DevKit/lib/ruby/gems/1.9.1/gems/turbolinks-2.5.3/lib/assets/javascripts/turbolinks.js.coffee)
 
