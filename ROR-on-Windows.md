@@ -51,3 +51,18 @@ gem install tzinfo-data
 ``` 
 
 More at: https://github.com/tzinfo/tzinfo/wiki/Resolving-TZInfo::DataSourceNotFound-Errors
+
+
+#### 4. Error: 
+
+```bash
+config.eager_load is set to nil. Please update your config/environments/*.rb files accordingly:
+
+  * development - set it to false
+  * test - set it to false (unless you use a tool that preloads your test environment)
+  * production - set it to true
+
+Rails Error: Unable to access log file. Please ensure that C:/Users/home/Desktop/ee/log/C:/RailsInstaller/Ruby2.2.0/bin/.log exists and is writable (ie, make it writable for user and group: chmod 0664 C:/Users/home/Desktop/ee/log/C:/RailsInstaller/Ruby2.2.0/bin/.log). The log level has been raised to WARN and the output directed to STDERR until the problem is fixed.
+```  
+
+#### Solution: ???
