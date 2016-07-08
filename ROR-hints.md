@@ -54,3 +54,11 @@ Write model method:
     node ? node.name : "no node"
   end
 ```
+
+#### Custom get_by_* method
+
+```ruby
+ def self.get_by_id(id)
+    where(id: id).first
+  end
+```
