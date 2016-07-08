@@ -10,6 +10,7 @@ if boolean?
 REPLACE WITH:
 
  boolean? ? do_one_thing : do_something_else
+ expression ? value_if_true : value_if_false
 ```
 
 ```ruby
