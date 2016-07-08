@@ -43,3 +43,14 @@ before_filter :set_site_data
 
 
 ```
+
+
+#### Avoid nil in view 
+
+Write model method:
+
+```ruby
+  def container_node_name
+    node ? node.name : "no node"
+  end
+```
