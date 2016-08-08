@@ -1,3 +1,5 @@
+## Mixines
+
 What is a Mixin?
 
 A Mixin is basically just a Module that is included into a Class. When you “mixin” a Module into a Class, the Class will have access to the methods of the Module.
@@ -46,3 +48,48 @@ User.hola!
 => Hola!
 ```
 
+## Inheritance
+
+```ruby
+class Car
+
+  def start_engine
+    true
+  end
+
+  def something
+    5
+  end
+
+end
+
+class Supercar < Car 
+
+  def something
+    7
+  end
+
+end
+
+```
+
+#### Super
+
+```ruby
+class Car
+  attr_accessor :colour
+ 
+  def initialize(colour)
+    @colour = colour
+  end
+end
+
+
+class Aventador < Car
+  def initialize(colour)
+    super
+  end
+end
+
+
+```
