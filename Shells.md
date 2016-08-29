@@ -13,3 +13,8 @@ Default shells in Ubuntu:
 Change shell:
 
 `chsh -s /bin/csh`
+
+
+Change password for user:
+
+`sudo passwd USERNAME`
