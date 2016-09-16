@@ -6,6 +6,13 @@ docker stop $(docker ps -a -q)
 docker rm $(docker ps -a -q)
 ```
 
+##### Remove all untagged images:
+```bash
+docker rmi $(docker images | grep "^<none>" | awk "{print $3}")
+```
+
+
+
 #### Specify port: 
 ```bash
 docker run -p 8080:8080 -td test02
